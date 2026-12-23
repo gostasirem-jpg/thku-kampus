@@ -1,0 +1,17 @@
+{
+  "name": "THKÜ Kampüs Uygulaması Önerisi",
+  "short_name": "THKÜ Kampüs",
+  "description": "Türk Hava Kurumu Üniversitesi için hazırlanmış öğrenci projesi önerisi. Resmî uygulama değildir.",
+  "lang": "tr",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#34488f",
+  "background_color": "#34488f",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
